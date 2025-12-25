@@ -24,3 +24,6 @@ nul
 
 # claude
 CLAUDE.md
+.claude/settings.local.json
+generate_test_episode.py
+.claude/settings.local.json
